@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Word Counter</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Outfit:wght@600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Word Counter</h1>
+    <p>Type or paste your text below</p>
+
+    <textarea id="text-input" placeholder="Start typing here..." aria-label="Your text" autofocus></textarea>
+
+    <div class="stats">
+      <div class="box">
+        <span id="word-count">0</span>
+        <small>Words</small>
+      </div>
+      <div class="box">
+        <span id="char-count">0</span>
+        <small>Characters</small>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
